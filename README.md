@@ -30,6 +30,38 @@
     └── ...                  # 更多测试图片
 ```
 
+## 测试结果
+
+以下是对测试图片进行描述生成的结果展示：
+
+### 1. cat.png
+
+![cat.png](images/cat.png)
+
+- **英文描述**：a cat laying on the ground next to a red door
+- **中文描述**：一只猫躺在地上 旁边的红色门
+
+### 2. park.jpg
+
+![park.jpg](images/park.jpg)
+
+- **英文描述**：a park with a bench and trees
+- **中文描述**：一个有长凳和树木的公园
+
+### 3. room.jpg
+
+![room.jpg](images/room.jpg)
+
+- **英文描述**：a living room with a couch, a table, and a television
+- **中文描述**：客厅,有沙发、桌子和电视机
+
+### 4. street.jpg
+
+![street.jpg](images/street.jpg)
+
+- **英文描述**：a red car is parked in front of a building
+- **中文描述**：一辆红色车停在大楼前面
+
 ---
 
 ## 环境要求
