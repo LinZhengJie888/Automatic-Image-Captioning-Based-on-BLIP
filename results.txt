@@ -1,0 +1,16 @@
+文件：cat.png
+英文：a cat laying on the ground next to a red door
+中文：一只猫躺在地上 旁边的红色门
+----------------------------------------
+文件：park.jpg
+英文：a park with a bench and trees
+中文：一个有长凳和树木的公园
+----------------------------------------
+文件：room.jpg
+英文：a living room with a couch, a table, and a television
+中文：客厅,有沙发、桌子和电视机
+----------------------------------------
+文件：street.jpg
+英文：a red car is parked in front of a building
+中文：一辆红色车停在大楼前面
+----------------------------------------
